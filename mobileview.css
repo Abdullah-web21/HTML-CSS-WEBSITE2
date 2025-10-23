@@ -1,0 +1,209 @@
+@media (max-width: 440px) {
+
+
+html,body{
+  overflow-x: hidden;
+}
+.topbar{
+  display: block;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow-x: hidden;
+  height: 100px;
+  width: 100%;
+    
+}
+.welcome{
+  font-size: 12px;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+}
+.topmenu {
+  font-size: 11px;
+  padding: 0;
+  
+}
+
+
+
+.mainheader {
+   
+  justify-content: left;
+  align-items: start;
+  padding: 20px 10px;
+  gap: 20px;
+  overflow-x: hidden;
+  height: 250px;
+}
+.logo{
+  padding-left: 0px;
+}
+
+.navbar{
+  height: 100px;
+}
+.nav-links {
+  top: 120px;
+
+}
+.searchbox {
+  padding: 7px 0 7px 7px;
+}
+
+
+.hero{
+  height: auto;
+  justify-content: left;
+  padding: 0;
+}
+.herocontent {
+  padding: 0px 0 30px 0;
+  margin: 0;
+}
+.herocontent h1 {
+  padding-top: 30px;
+
+  font-size: 17px;
+
+}
+.herocontent p {
+  font-size: 6px;
+  line-height: 9px;
+
+ 
+}
+.herocontent a,#b {
+  margin: 0 5px 10px 0px;
+
+  font-size: 5px;
+  padding: 5px 15px 5px 15px;
+   
+}
+   
+
+
+
+
+
+.box img {
+  width: 100%;
+
+  height: auto;
+  max-height: 150;
+  
+}
+
+  .categorydiv h1 {
+ 
+    margin-bottom: 20px;
+  }
+
+
+
+
+ .grid {
+    grid-template-columns: repeat(1,1fr);
+    padding: 15px;
+    gap: 10px;
+    width: auto;
+    height: auto;
+  }
+.textcontent {
+    padding: 10px;
+}
+.caticon i{
+ 
+  font-size: 20px;
+}
+
+
+
+
+    .imagesgrid {
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 30px;
+    padding: 0 70px 0 70px;
+  }
+  .sendbtn{
+    width: 40%;
+    font-size: 13px;
+
+  }
+
+
+
+
+    h1 {
+    
+    font-size: 34px;
+    padding: auto;
+
+  }
+    .readmore {
+      color: white;
+    padding: 10px 0;
+    font-size: 14px;
+  }
+   .newscard{
+    padding-bottom: 20px;
+   }
+
+
+ 
+
+  .testimonial-image-wrapper {
+ 
+  width: 100px;
+  height: 100px;
+  padding: 20px 100px 20px 100px;
+
+}
+.testimonial-cards{
+  gap: 100px;
+  margin: 0 10px;
+}
+
+
+.footersection{
+  margin-bottom: 0;
+}
+
+
+
+
+
+ .footerbottom {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: left;
+    text-align: left;
+    padding: 15px 10px;
+    font-size: 13px;
+    margin: 0;
+    height: auto;
+  }
+
+  .Copyright {
+    display: flex;
+    flex-direction: row;
+    align-items: left;
+    justify-content: left;
+    padding: 10px 10px;
+    font-size: 11px;
+  }
+
+  .footericons {
+    justify-content: center;
+    margin: 20px 10px 20px 0;
+    font-size: 20px;
+  }
+
+
+
+
+
+}

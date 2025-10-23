@@ -1,0 +1,446 @@
+@media (min-width: 769px) and (max-width: 998px){
+ 
+html,body{
+  overflow-x: hidden;
+} 
+ 
+.infosection{
+  gap: 10px;
+}
+.customer-support {
+  font-size: 13px;
+}
+.navbar{
+  height: 30px;
+  position: relative;
+  position: sticky;
+  z-index: 1000;
+  top: 100;
+}
+.nav-links a{
+  padding: 20px;
+  margin: 0;
+  height: 20px;
+}
+
+.searchbox{
+  font-size: 16px;
+  height: 40px;
+  padding: 10px;
+}
+.logo{
+  display: flex;
+  width: 100%;
+  max-width: 150px
+    
+}
+.infosection{
+  gap: 10px;
+}
+.infobox p{
+  font-size: 11px;
+}
+.infobox strong{
+  font-size: 13px;
+}
+
+
+
+
+
+.hero{
+  height: 120vh;
+  padding: 0;
+}
+.herocontent{
+  padding: 0;
+}
+.herocontent h1{
+  padding: 100px 0 0 0;
+  margin: 0;
+  font-size: 37px;
+
+}
+.herocontent p{
+  font-size: 14px;
+  margin-top: 0;
+}
+.herocontent a, #b{
+  font-size: 11px;
+}
+
+
+
+
+
+.boxcontainer {
+  padding: 0;
+  margin: 0 0 80px 0;
+}
+
+.box {
+  background-color: white;
+  box-shadow: 0 1px 1px rgba(0,0,0,0.1);
+  width: 100%;
+  margin:  60px 100px 0px 100px;
+  text-align: center;
+  padding: 20px;
+  
+}
+.box img {
+  width: 100%;
+
+  height: auto;
+  
+}
+.box h3 {
+
+  font-size: 16px;
+
+}
+
+
+
+
+.container {
+  padding: 15px;
+  background-attachment: fixed; 
+}
+.categorydiv h1 {
+  font-size: 34px;
+  text-align: center;
+  justify-content: center;
+  margin: 40px 0 30px 0;
+  padding: 0;
+}
+.grid {
+  grid-template-columns: repeat(2,1fr);
+  padding: 15px 100px 30px 100px;
+  gap: 30px;
+  width: auto;
+  height: 500px;
+  margin-bottom: 40px;
+}
+.griditem {
+  align-items: flex-start;
+  padding: 0px;
+  height: 150px;
+}
+.caticon {
+  width: 80px;
+  height: 100%;
+  margin-right: 10px;
+  justify-content: center;
+}
+.caticon i {
+  font-size: 25px;
+  padding: 10px;
+}
+.textcontent {
+  padding: 0px;
+  margin-top: 10px;
+  line-height: 11px;
+}
+.textcontent h2 {
+  font-size: 16px;
+  text-align: left;
+}
+.textcontent p {
+  font-size: 14px;
+  text-align: left;
+}
+
+
+
+.sectionwrapper {
+  flex-direction: column;
+  padding: 0px 100px 30px 100px;
+}
+.aboutus  {
+  flex: 1 1 100%;
+  margin: 0;
+  padding: 80px 0 20px;
+}
+.whychooseus{
+  flex: 1 1 100%;
+  margin: 0;
+  padding: 20px 0 50px;
+}
+.aboutus h2, .whychooseus h2 {
+  font-size: 34px;
+  padding: 0;
+  margin: 0 0 10px 0;
+  text-align: start;
+}
+#para {
+  font-size: 14px;
+  line-height: 18px;
+  text-align: left;
+  padding: 0;
+}
+.imagerow {
+  flex-wrap: wrap;
+  justify-content: left;
+  gap: 10px;
+}
+.imagerow img {
+  max-width: 30%; 
+  margin-bottom: 10px;
+}
+.chooseitem {
+  margin-bottom: 25px;
+}
+.freediagnosis {
+  align-items: flex-start;
+}
+.freediagnosis i {
+  font-size: 18px;
+  padding-top: 5px;
+}
+.chooseitem h3 {
+  font-size: 18px;
+}
+.chooseitem p {
+  font-size: 14px;
+  padding-left: 25px;
+  line-height: 26px;
+}
+
+.statssection{
+
+  padding: 50px 60px;
+    
+}
+
+
+
+
+
+.containerss {
+  flex-direction: column;
+  padding: 15px;
+}
+.section {
+  margin: 15px 0;
+  min-width: 100%;
+}
+.section h2 {
+  font-size: 34px;
+  text-align: left;
+  margin-left: 70px;
+}
+.imagesgrid {
+  grid-template-columns: repeat(4, 1fr); 
+  gap: 30px;
+  padding: 0 70px 0 70px;
+}
+.imagesgrid img {
+  height: auto;
+
+}
+.formgroup {
+  flex-direction: column;
+  gap: 10px;
+  margin: 0 70px 0 70px;
+}
+.formgroup input,
+.formgroup select,
+.formgroup textarea {
+  width: auto; 
+  font-size: 14px;
+}
+.sendbtn {
+  width: 15%;
+  padding: 12px;
+  font-size: 14px;
+}
+.section .underline{
+  margin-left: 70px;
+}
+ h1 {
+  
+  font-size: 34px;
+  padding-left: 100px;
+
+
+}
+.readmore {
+  padding-right: 70px;
+  font-size: 14px;
+}
+.newsgrid {
+  width: auto;
+  gap: 15px;
+  padding-left: 70px;
+  padding-right: 100px;
+}
+.newscard {
+  flex: 1 1 100%;
+  height: 300px;
+  padding-bottom: 80px;
+}
+.newscard img{
+  height: 300px;
+}
+.newstitle {
+  font-size: 18px;
+}
+.newscontent {
+  padding: 12px 15px;
+}
+.testimonial-cards {
+  gap: 100px;
+}
+.testimonial-name{
+  font-size: 16px;
+}
+.testimonial-location{
+    font-size: 14px;
+}
+
+
+
+.contain {
+  width: 100%;
+  height: 200px;
+  background-color: #eee;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.imageroww {
+  display: flex;
+  gap: 30px;
+  animation: slideRight 20s linear infinite;
+}
+
+.imageroww img {
+  width: 250px;
+  height: 100%;
+  object-fit: cover;
+  flex-shrink: 0;
+  border-radius: 0; 
+  border: 2px solid transparent; 
+  transition: border-color 0.3s ease;
+}
+
+.imageroww img:hover {
+  border-color: #43c3ea; 
+}
+
+@keyframes slideRight {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+
+
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  justify-content: left; 
+  align-items: start;   
+  height: auto;
+  padding: 30px 20px;
+}
+
+.inf, .subscribeuss, .contactuss , .servicess{
+  display: flex;
+  width: auto;
+  
+  flex-direction: column;
+  justify-content: left;
+  align-items: start;
+
+  padding-left: 70px;
+}
+.inf img {
+  width: auto;
+  padding: 0;
+  margin: 0;
+}
+
+.inf a {
+  margin-top: 20px;
+}
+.inf p{
+  margin: 0;
+  padding: 0;
+}
+
+.subscribeuss p {
+  font-size: 14px;
+  padding: 0;
+  margin: 0;
+  justify-content: left;
+  align-items: start;
+    
+}
+.subscribeuss h1{
+  padding: 0;
+
+}
+.subscribeuss i{
+  padding-left: 20px;
+}
+.contactuss h1{
+  padding: 0;
+  margin: 0;
+}
+.contactuss p{
+  font-size: 14px;
+  gap: 0;
+}
+
+.footersection{
+  flex-direction: column;
+  width: 100%;
+  margin-left: 70px;
+  margin-bottom: 0;
+}
+
+
+
+  
+.footerbottom {
+  display: flex;
+  flex-direction: row;
+  align-items: start;
+  justify-content: left;
+  padding: 15px 20px;
+  font-size: 13px;
+  height: auto;
+}
+
+.Copyright {
+  display: flex;
+  flex-direction: row;
+  align-items: baseline;
+  justify-content: left;
+  text-align: center;
+  padding: 10px 70px;
+  font-size: 14px;
+  padding-top: 30px;
+}
+
+.footericons {
+  justify-content: center;
+  align-items: center;
+  margin: 20px 70px 0 0;
+  font-size: 36px;
+}
+}
+
+
+
+
+
+
+
